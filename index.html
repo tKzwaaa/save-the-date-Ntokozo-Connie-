@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ntokozo &amp; Connie | Save the Date</title>
+<meta name="description" content="Save the date: Ntokozo &amp; Connie are getting married on 24 March 2027 at Ground the Venue, Muldersdrift.">
+<meta property="og:title" content="Ntokozo &amp; Connie | Save the Date">
+<meta property="og:description" content="24 March 2027 · Ground the Venue, Muldersdrift, South Africa">
+<meta property="og:image" content="images/couple.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0d0d0d;
+    --ink:#1a1a1a;
+    --white:#ffffff;
+    --ivory:#f6f1e7;
+    --ivory-deep:#e9e1d0;
+    --line:rgba(26,26,26,.14);
+    --serif:"Cormorant Garamond","Playfair Display",Georgia,serif;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+  .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;min-height:100svh;background:var(--black);color:var(--white);display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;overflow:hidden;padding:3.5rem 1.25rem 2rem}
+  .hero-photo{position:absolute;inset:0;z-index:0}
+  .hero-photo img,.hero-photo .placeholder{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.88) 0%,rgba(13,13,13,.35) 32%,rgba(13,13,13,.45) 55%,rgba(13,13,13,.94) 100%)}
+  /* Shown only until you add images/couple.jpg */
+  .placeholder{display:none;background:radial-gradient(ellipse at 50% 45%,#3a3a3a 0%,#161616 70%);align-items:center;justify-content:center;flex-direction:column;gap:.6rem;color:rgba(255,255,255,.45);font-family:var(--serif);font-style:italic;font-size:1.2rem}
+  .placeholder.show{display:flex}
+  .placeholder svg{width:140px;opacity:.5}
+  .hero > *:not(.hero-photo){position:relative;z-index:1}
+  .hero-top{margin-top:1rem}
+  .std{font-family:var(--serif);font-weight:500;font-size:clamp(3.6rem,13vw,7.5rem);line-height:.9;letter-spacing:.01em}
+  .std em{display:block;font-style:italic;font-weight:400;font-size:.42em;letter-spacing:.04em;margin:.1em 0}
+  .ornament{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.4rem;color:rgba(255,255,255,.8)}
+  .ornament::before,.ornament::after{content:"";width:56px;height:1px;background:currentColor;opacity:.6}
+  .ornament span{font-size:.9rem}
+  .hero-bottom{width:100%;max-width:640px}
+  .names{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:.14em;text-transform:uppercase;line-height:1.1}
+  .names span{display:block;font-style:italic;text-transform:none;letter-spacing:0;font-size:.7em;margin:.1em 0}
+  .date{margin-top:.9rem;letter-spacing:.3em;font-size:.95rem;font-weight:400}
+  .place{margin-top:.25rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.78)}
+
+  .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin:1.8rem auto 0;max-width:420px}
+  .countdown div{border:1px solid rgba(255,255,255,.28);padding:.7rem .2rem;backdrop-filter:blur(4px);background:rgba(255,255,255,.05)}
+  .countdown b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,6vw,2.3rem);line-height:1}
+  .countdown small{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+  .countdown-done{font-family:var(--serif);font-style:italic;font-size:1.6rem;margin-top:1.6rem}
+
+  .scroll{display:inline-flex;flex-direction:column;align-items:center;gap:.5rem;margin-top:1.8rem;text-decoration:none;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+  .scroll i{width:1px;height:38px;background:linear-gradient(var(--white),transparent);animation:drop 1.8s ease-in-out infinite}
+  @keyframes drop{0%{transform:scaleY(.2);transform-origin:top;opacity:.3}50%{transform:scaleY(1);transform-origin:top;opacity:1}100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
+
+  /* DETAILS */
+  section{padding:clamp(4rem,10vw,7rem) 0}
+  .section-head{text-align:center;margin-bottom:3rem}
+  .section-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.1;margin-top:.6rem}
+  .section-head p{max-width:520px;margin:1rem auto 0;color:#555}
+  .details{background:var(--ivory)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+  .card{background:var(--white);border:1px solid var(--line);padding:2.2rem 2rem}
+  .card h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin-bottom:1rem}
+  .card dl{display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.2rem;font-size:.95rem}
+  .card dt{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;padding-top:.3rem}
+  .card dd{color:#333}
+  .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+  .btn{display:inline-block;text-decoration:none;padding:.9rem 1.5rem;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;border:1px solid var(--black);background:var(--black);color:var(--white);cursor:pointer;font-family:var(--sans);transition:.25s}
+  .btn:hover{background:transparent;color:var(--black)}
+  .btn.ghost{background:transparent;color:var(--black)}
+  .btn.ghost:hover{background:var(--black);color:var(--white)}
+  .map{border:1px solid var(--line);background:var(--ivory-deep);min-height:340px;overflow:hidden}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(1) contrast(1.05)}
+  .note{margin-top:1.4rem;font-size:.82rem;color:#666;font-style:italic}
+
+  /* FAQ */
+  .faq-list{max-width:760px;margin-inline:auto;border-top:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem .2rem;font-family:var(--serif);font-size:1.5rem;font-weight:500}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--sans);font-weight:200;font-size:1.8rem;transition:transform .3s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 .2rem 1.6rem;color:#444;max-width:640px}
+  summary:focus-visible,.btn:focus-visible,.scroll:focus-visible{outline:2px solid var(--black);outline-offset:3px}
+
+  footer{background:var(--black);color:var(--white);text-align:center;padding:4rem 1.25rem}
+  footer .names{font-size:clamp(1.6rem,5vw,2.4rem)}
+  footer p{margin-top:.8rem;font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.scroll i{animation:none}}
+
+  @media (max-width:820px){
+    .grid{grid-template-columns:1fr}
+    .card{padding:1.8rem 1.4rem}
+    .card dl{grid-template-columns:1fr;gap:.1rem}
+    .card dt{padding-top:.8rem}
+    .map,.map iframe{min-height:280px}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <!--
+    PHOTO: save your picture as  images/couple.jpg  (next to this index.html).
+    Portrait or square photos work best. Until then, a placeholder shows.
+  -->
+  <div class="hero-photo" aria-hidden="true">
+    <img src="images/couple.jpg" alt="" id="couplePhoto">
+    <div class="placeholder" id="photoPlaceholder">
+      <svg viewBox="0 0 120 120" fill="currentColor" aria-hidden="true"><circle cx="45" cy="42" r="16"/><path d="M15 100c0-22 13-34 30-34s30 12 30 34z"/><circle cx="80" cy="38" r="15" opacity=".75"/><path d="M52 100c2-20 12-32 28-32s28 12 28 32z" opacity=".75"/></svg>
+      <span>Your photo here</span>
+    </div>
+  </div>
+
+  <div class="hero-top">
+    <h1 class="std">Save<em>the</em>date</h1>
+    <div class="ornament" aria-hidden="true"><span>&#10086;</span></div>
+  </div>
+
+  <div class="hero-bottom">
+    <p class="names">Ntokozo <span>&amp;</span> Connie</p>
+    <p class="date">24 &middot; 03 &middot; 2027</p>
+    <p class="place">Ground the Venue &middot; Muldersdrift, South Africa</p>
+
+    <div class="countdown" id="countdown" role="timer" aria-live="off" aria-label="Countdown to the wedding">
+      <div><b id="cd-d">--</b><small>Days</small></div>
+      <div><b id="cd-h">--</b><small>Hours</small></div>
+      <div><b id="cd-m">--</b><small>Mins</small></div>
+      <div><b id="cd-s">--</b><small>Secs</small></div>
+    </div>
+
+    <a class="scroll" href="#details" aria-label="Scroll to details"><span>Details</span><i></i></a>
+  </div>
+</header>
+
+<!-- DETAILS -->
+<section class="details" id="details">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">The Weekend</p>
+      <h2>Join us in Muldersdrift</h2>
+      <p>We are so excited to celebrate with the people we love most. Here is everything you need to hold the date.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card reveal">
+        <h3>Wedding Day</h3>
+        <dl>
+          <dt>Date</dt><dd>Wednesday, 24 March 2027</dd>
+          <dt>Venue</dt><dd>Ground the Venue</dd>
+          <dt>Location</dt><dd>Muldersdrift, Gauteng, South Africa</dd>
+          <dt>Ceremony</dt><dd>Time to be confirmed</dd>
+          <dt>Celebration</dt><dd>Reception to follow the ceremony</dd>
+        </dl>
+        <div class="actions">
+          <button class="btn" id="icsBtn" type="button">Add to Calendar</button>
+          <a class="btn ghost" id="gcalLink" target="_blank" rel="noopener" href="#">Google Calendar</a>
+          <a class="btn ghost" id="mapLink" target="_blank" rel="noopener" href="#">Get Directions</a>
+        </div>
+        <p class="note">Full address, programme and timings will be shared with your formal invitation.</p>
+      </div>
+
+      <div class="map reveal">
+        <iframe title="Map of Ground the Venue, Muldersdrift" loading="lazy" referrerpolicy="no-referrer-when-downgrade" id="mapFrame"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Good to Know</p>
+      <h2>Questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>What should I wear?</summary>
+        <p>Formal attire. Think elegant and polished: suits, evening dresses and your finest traditional wear are all welcome. Our palette is white, black and ivory, so we kindly ask guests to avoid white and ivory so the bride can shine.</p>
+      </details>
+      <details>
+        <summary>Are children invited?</summary>
+        <p>We love your little ones, but our celebration is an adults-only occasion. Thank you for understanding and for making arrangements so you can relax and enjoy the day with us.</p>
+      </details>
+      <details>
+        <summary>When will the formal invitation arrive?</summary>
+        <p>Formal invitations, including the RSVP details, will follow closer to the date. For now, please save the date and keep an eye on your inbox and WhatsApp.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="names">Ntokozo &amp; Connie</p>
+  <p>24.03.2027 &middot; Muldersdrift</p>
+</footer>
+
+<script>
+(function(){
+  /* ---------- Edit these if anything changes ---------- */
+  var EVENT = {
+    title: "Ntokozo & Connie's Wedding",
+    venue: "Ground the Venue, Muldersdrift, South Africa",
+    description: "Save the date! Ntokozo & Connie are getting married. Formal invitation to follow.",
+    year: 2027, month: 3, day: 24,        // month is 1-12
+    countdownTarget: "2027-03-24T00:00:00+02:00" // South Africa time
+  };
+  /* ---------------------------------------------------- */
+
+  var q = encodeURIComponent("Ground the Venue Muldersdrift South Africa");
+  document.getElementById("mapLink").href = "https://www.google.com/maps/dir/?api=1&destination=" + q;
+  document.getElementById("mapFrame").src = "https://www.google.com/maps?q=" + q + "&output=embed";
+
+  function pad(n){return String(n).padStart(2,"0")}
+  function ymd(d){return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())}
+  var start = new Date(Date.UTC(EVENT.year, EVENT.month-1, EVENT.day));
+  var end = new Date(start.getTime() + 86400000); // all-day: end date is exclusive
+
+  document.getElementById("gcalLink").href =
+    "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    "&text=" + encodeURIComponent(EVENT.title) +
+    "&dates=" + ymd(start) + "/" + ymd(end) +
+    "&details=" + encodeURIComponent(EVENT.description) +
+    "&location=" + encodeURIComponent(EVENT.venue);
+
+  document.getElementById("icsBtn").addEventListener("click", function(){
+    var esc = function(s){return s.replace(/[\\;,]/g, function(m){return "\\"+m}).replace(/\n/g,"\\n")};
+    var stamp = new Date().toISOString().replace(/[-:]/g,"").split(".")[0]+"Z";
+    var ics = [
+      "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ntokozo and Connie//Save the Date//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",
+      "BEGIN:VEVENT",
+      "UID:wedding-"+ymd(start)+"@ntokozo-connie",
+      "DTSTAMP:"+stamp,
+      "DTSTART;VALUE=DATE:"+ymd(start),
+      "DTEND;VALUE=DATE:"+ymd(end),
+      "SUMMARY:"+esc(EVENT.title),
+      "LOCATION:"+esc(EVENT.venue),
+      "DESCRIPTION:"+esc(EVENT.description),
+      "BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY","DESCRIPTION:Wedding in one week","END:VALARM",
+      "END:VEVENT","END:VCALENDAR"
+    ].join("\r\n");
+    var blob = new Blob([ics], {type:"text/calendar;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "Ntokozo-and-Connie-Wedding.ics";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href)}, 1000);
+  });
+
+  /* Countdown */
+  var target = new Date(EVENT.countdownTarget).getTime();
+  var box = document.getElementById("countdown");
+  var els = {d:document.getElementById("cd-d"),h:document.getElementById("cd-h"),m:document.getElementById("cd-m"),s:document.getElementById("cd-s")};
+  function tick(){
+    var diff = target - Date.now();
+    if (diff <= 0){
+      box.outerHTML = '<p class="countdown-done">Today is the day!</p>';
+      clearInterval(timer); return;
+    }
+    var s = Math.floor(diff/1000);
+    els.d.textContent = Math.floor(s/86400);
+    els.h.textContent = pad(Math.floor(s%86400/3600));
+    els.m.textContent = pad(Math.floor(s%3600/60));
+    els.s.textContent = pad(s%60);
+  }
+  var timer = setInterval(tick, 1000); tick();
+
+  /* Photo placeholder fallback */
+  var img = document.getElementById("couplePhoto"), ph = document.getElementById("photoPlaceholder");
+  function noPhoto(){img.style.display="none"; ph.classList.add("show")}
+  img.addEventListener("error", noPhoto);
+  if (img.complete && img.naturalWidth === 0) noPhoto();
+
+  /* Scroll reveal */
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add("in"); io.unobserve(e.target)} });
+    }, {threshold:.12});
+    items.forEach(function(i){io.observe(i)});
+  } else { items.forEach(function(i){i.classList.add("in")}) }
+})();
+</script>
+</body>
+</html>
